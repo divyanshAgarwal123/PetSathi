@@ -1,0 +1,33 @@
+{
+  "pr": "https://github.com/Riya-Kharade/PetSathi/pull/341",
+  "issue": "https://github.com/Riya-Kharade/PetSathi/issues/326",
+  "head": "5b0bdc12973ecff15fdbd883681f4f516cec3785",
+  "mainParent": "197648c1ad460832d7518bf0c4e65f80f6509923",
+  "mergeCommit": "04d16ef6fdc34913859575a28be7b61f423e4dac",
+  "checkedAt": "2026-11-30T15:35:58.149783+00:00",
+  "browserWidths": [
+    1440,
+    768,
+    390
+  ],
+  "preview": "https://deploy-preview-341--petsathi-nsoc.netlify.app",
+  "gitBlobs": {
+    "frontend/pages/pets/reptiles/index.html": "f800b706951c7f06addf3dad9c3f003964f6cac7",
+    "frontend/pages/pets/reptiles/reptiles.html": "f800b706951c7f06addf3dad9c3f003964f6cac7",
+    "frontend/pages/pets/reptiles/safety.html": "d32bf51926c6f53df9a74877addeeb08a7c275d6",
+    "frontend/pages/pets/reptiles/nutrition.html": "c91b3760b8284b339c34a2a49696d65f097610a3",
+    "frontend/pages/pets/reptiles/care.html": "93553e202659f19f07c730be41ddea03d7340aed",
+    "frontend/css/global.css": "7a43bcc4733db9b080b549d843303deec6111e93",
+    "frontend/js/main.js": "4d1d50ce122a316fe643f765d3f3ced5cd0ca77f",
+    "frontend/components/header.html": "dc475351444017b5ddbacdd246ccf85c1731ad44"
+  },
+  "artifacts": {
+    "pet341-hosted-normalization.json": "2d987b5ebcb90f9b26048fb9ef3c84953f9ce7c875a89d00c9da874b8f7b3003",
+    "nutrition-1440.png": "86eea2a3c530022f6e6b8addddfce7ed82a4c3f611c640068746411b37ecb74a",
+    "nutrition-390.png": "9905fc4ccf9fb3660846d9deac44f30d2034b2bba284b701a840303db75de3fc",
+    "hero-390.png": "6973447c55ed36736a6ea6a6f7761245ff0fb25dead81ca38d9f222f51aa0a92",
+    "hero-1440.png": "82f9a1f789cd80e9742f98e0b148d210b8d050de1b3af31937b4d129f7a7578b",
+    "pet341-browser-deployed-final.log": "b4d0dedea898da8a4be973d6b7469b3015a8bf38ac2dd92c82497edc818e4468",
+    "pet341-browser-local-final.log": "7c84539d0ff5cb91da42018b7f9366045ce0dc9e28bce500b94a310848672e3a"
+  }
+}
