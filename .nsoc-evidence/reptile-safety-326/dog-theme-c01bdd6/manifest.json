@@ -1,0 +1,77 @@
+{
+  "sourceHead": "c01bdd6fc0cc282679e994a85f021a47110cc60b",
+  "sourceParents": [
+    "5b0bdc12973ecff15fdbd883681f4f516cec3785",
+    "b146feb686f48385983cccf65ef0b23f78413926"
+  ],
+  "sourceTree": "8113a17a4d280b0a1a4d3a16f44b69945d475d22",
+  "sourceBlobs": {
+    "frontend/pages/pets/reptiles/safety.html": "ecac73ce012dc0a151dcec843d14d67e0cf96985",
+    "frontend/pages/pets/reptiles/index.html": "f800b706951c7f06addf3dad9c3f003964f6cac7",
+    "frontend/css/global.css": "7a43bcc4733db9b080b549d843303deec6111e93",
+    "frontend/css/home.css": "d4ff4faab55845c62a2a27d0ec87e1b48756e775",
+    "frontend/css/inner.css": "395882e2f8b09bc54fdcd8edf772db83a3dbe414"
+  },
+  "themeReference": "https://petsathi-nsoc.netlify.app/frontend/pages/pets/dogs/",
+  "maintainerRequest": "https://github.com/Riya-Kharade/PetSathi/pull/341#issuecomment-7323377897",
+  "preview": "https://deploy-preview-341--petsathi-nsoc.netlify.app/frontend/pages/pets/reptiles/safety.html",
+  "deploymentProof": {
+    "head": "c01bdd6fc0cc282679e994a85f021a47110cc60b",
+    "deployId": "6b0f29b47b1b895d6dff4020",
+    "normalizedPageMatchesCommit": true,
+    "expectedTransforms": [
+      "three navigation URL rewrites",
+      "deploy preview annotation markup"
+    ]
+  },
+  "browserWidths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "staticFallbackPassed": true,
+  "artifacts": {
+    "deployed-browser-results.json": {
+      "sha256": "bc52dc8355fff5d2b951d9bdaa4c67d2376d52300bb5de19a3096968f5de55e8",
+      "bytes": 1169
+    },
+    "hero-1440.png": {
+      "sha256": "98a0deb7e94d098ad884707e3353f90760f4d97783911739061a17a6c8304a68",
+      "bytes": 402232
+    },
+    "hero-390.png": {
+      "sha256": "face11cba223c7723f30cd8ae0e93af5efb1302827771997f8ad6037fdb19e62",
+      "bytes": 204466
+    },
+    "local-browser-results.json": {
+      "sha256": "f5302babf376ec4434a2d8d9175ef1797085b7de943d0557600d46a1324361d9",
+      "bytes": 1151
+    },
+    "navigation-1440.png": {
+      "sha256": "e63c81e1eac633b6891e5684b8b72a4d6d0f6e966f9994d20d9a54a2ea985829",
+      "bytes": 38331
+    },
+    "navigation-390.png": {
+      "sha256": "6ade35529ec7c3693546f0e5f3c6edfe94060d0f0d62e3475e1ce66ad54dc3bf",
+      "bytes": 34845
+    },
+    "nutrition-1440.png": {
+      "sha256": "7fa4560509869ce1d9572add23be9b26b33d9153d5c49a114e4fdd0510463ee7",
+      "bytes": 27125
+    },
+    "nutrition-390.png": {
+      "sha256": "ede34bf8489acc701b52c17098d1675e2faecc72510f077a28150b81078153e6",
+      "bytes": 23907
+    },
+    "section-1440.png": {
+      "sha256": "a9e4021c76d38e52520f83339a83bf6dad3bdbce357b7a8c6d157293a8cb443e",
+      "bytes": 36290
+    },
+    "section-390.png": {
+      "sha256": "71537f6cf2cdd664bbcbbc801849345cf57fa42c46f676a31836a2966051d501",
+      "bytes": 20911
+    }
+  }
+}

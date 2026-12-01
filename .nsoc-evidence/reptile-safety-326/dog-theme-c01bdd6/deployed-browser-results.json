@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "deployed",
+    "width": 1440,
+    "heroIcons": 2,
+    "filterMatches": 2,
+    "noResultsRecovery": true,
+    "keyboardTopics": 5,
+    "navigationColumns": 6,
+    "cta": true,
+    "localErrors": 0
+  },
+  {
+    "mode": "deployed",
+    "width": 1024,
+    "heroIcons": 2,
+    "filterMatches": 2,
+    "noResultsRecovery": true,
+    "keyboardTopics": 5,
+    "navigationColumns": 3,
+    "cta": true,
+    "localErrors": 0
+  },
+  {
+    "mode": "deployed",
+    "width": 768,
+    "heroIcons": 2,
+    "filterMatches": 2,
+    "noResultsRecovery": true,
+    "keyboardTopics": 5,
+    "navigationColumns": 3,
+    "cta": true,
+    "localErrors": 0
+  },
+  {
+    "mode": "deployed",
+    "width": 390,
+    "heroIcons": 2,
+    "filterMatches": 2,
+    "noResultsRecovery": true,
+    "keyboardTopics": 5,
+    "navigationColumns": 2,
+    "cta": true,
+    "localErrors": 0
+  },
+  {
+    "mode": "deployed",
+    "width": 320,
+    "heroIcons": 2,
+    "filterMatches": 2,
+    "noResultsRecovery": true,
+    "keyboardTopics": 5,
+    "navigationColumns": 2,
+    "cta": true,
+    "localErrors": 0
+  },
+  {
+    "mode": "deployed",
+    "noScript": true,
+    "keyboardTopics": 5
+  }
+]
