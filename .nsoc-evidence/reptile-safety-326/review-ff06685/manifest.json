@@ -1,0 +1,22 @@
+{
+  "sourcePR": "https://github.com/Riya-Kharade/PetSathi/pull/341",
+  "sourceHead": "ff06685c694bfde417bb9d199d6f47d6b74b3b8f",
+  "currentMainTested": "2e378dd523c7cd6df8994e7bebb81c1a17538b22",
+  "prospectiveTree": "dc1f610c60c007892eb903364f763ec007d31e28",
+  "sourceBlobs": {
+    "frontend/pages/pets/reptiles/safety.html": "809b39661db620a5e44fcf167beb069abc2b43af"
+  },
+  "artifacts": {
+    "hero-1440.png": "b82681ead75f7dadf0e085de0473d845d4dff20681726d871b9ad71ddc964ce8",
+    "hero-390.png": "cd30dc683bc8724f04d32f0b4cb5b5317baf1b1e9f077e783d8790409aa9ea30",
+    "navigation-1440.png": "ab64e846c3fd2d08dfa271734545f7ca8f4b1b6793914a36b64b79d0f39242a4",
+    "navigation-390.png": "9bca317114ddaf177d6f31eb4cbfe8261992ab852e8b494f165c0c0c16676b71",
+    "section-1440.png": "95df2b2f97dddb21f88d4ead1600ffa3039b00f45261c04480756db5d026a233",
+    "section-390.png": "9c318f7df6fa84641f80b11291474eb5cf57d3713b92073f7f10ec9954aac66e",
+    "nutrition-1440.png": "6c5944cf22705cdfdbf5a7a8c35db53ad3aef4b3ceda1e549ec8886ff9f260bb",
+    "nutrition-390.png": "ac56526d891928ab6c4b394b6cb995c765e94e5a66064c925b348d5e0e7b0fed",
+    "pet341-prospective-browser.log": "ea04297ee10f10ce4800bae14c31735117ff4e3720770f8428b1ed1cadfdb6b2"
+  },
+  "browser": "Chrome at 1440, 1024, 768, 390 and 320 pixels and without JavaScript",
+  "evidenceScope": "Local prospective integration tree. Hosted preview is checked independently."
+}
