@@ -1,0 +1,28 @@
+{
+  "sourcePR": "https://github.com/Riya-Kharade/PetSathi/pull/341",
+  "sourceHead": "53439968f24a7ef8ba6c060ad8c82c7efcadefcb",
+  "sourceParent": "ff06685c694bfde417bb9d199d6f47d6b74b3b8f",
+  "integrationBase": "21c2286ad9eaabadc9324b76d797c35ad5d34c9d",
+  "integrationTree": "823424813cf688616ccea6bf169294b79cdc3488",
+  "sourceBlobs": {
+    "frontend/pages/pets/reptiles/safety.html": "1f17a867a045c6d1e4356348005c56378f0dd7f1"
+  },
+  "preview": "https://deploy-preview-341--petsathi-nsoc.netlify.app/frontend/pages/pets/reptiles/safety.html",
+  "hostedBodyNormalization": "The hosted response matches the source after canonical URL rewriting on three anchors and Netlify deploy metadata injection.",
+  "browserWidths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "noJavaScriptFallbackPassed": true,
+  "validation": "Each heading renders two decorative paw prints per corner. All five topic links and keyboard actions, search/reset and call-to-action links passed.",
+  "sha256": {
+    "hosted-browser.ndjson": "da16b2cfa7842eb14bc8f1a6e05646bd5fe4a7c48061b180efac0b332883efbe",
+    "section-390.png": "e3e5509edb37c6edc072966007d7bea821398a7a6cb913d3d12b70aa13972144",
+    "section-320.png": "a209c6505d6df0176d0b86e8c22627b48d3a6ec95a685df17040700fa76e9a63",
+    "section-1440.png": "04b2f6e82e3660526e0574e935d76c6190e3c6b96ed12087da7bb03da28f1450",
+    "local-browser.ndjson": "c7ae0366282abd12eb3f5f348c6e7818751fb15d53a3e355d4b79946ac11b749"
+  }
+}
