@@ -1,0 +1,13 @@
+{
+  "issue": "https://github.com/Riya-Kharade/PetSathi/issues/405",
+  "sourceHead": "fa44205a40510056b1f0c104af8491aac12c2efc",
+  "comparisonParent": "a69fe1a84a3cc7592d07b79fe8e85d2cdb575ec0",
+  "sourcePath": "frontend/pages/sitemap.html",
+  "sourceFileSha256": "bf4e189f1c4d9eefd7454f51998b627b5bd792128001e0ed28784097c25bf81c",
+  "screenshots": {
+    "walkers-baseline-1280.png": "aa64d5f3e2fd7ff1093b1c9a05eba6fe7d5fc7d5ddebca8fa21099b68888a9f1",
+    "walkers-baseline-390.png": "96a5aeec132ce451579b8b23bf1d6df259efccbf96d58fdcb419dc053d6afc50",
+    "walkers-production-1280.png": "b2ddd899696f836759a2478de218b8df1801d97e01d2f62e587379317c402204",
+    "walkers-production-390.png": "34a70688ab5766fecc65412a77557b57b3b39773d011e37cdea7e3234e6aa28a"
+  }
+}
