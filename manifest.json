@@ -1,0 +1,24 @@
+{
+  "pullRequest": "https://github.com/Riya-Kharade/PetSathi/pull/408",
+  "sourceHead": "d5cab667737e72a3d1e90a134a534f37f8e186c5",
+  "actualParent": "fa44205a40510056b1f0c104af8491aac12c2efc",
+  "ownerMain": "a69fe1a84a3cc7592d07b79fe8e85d2cdb575ec0",
+  "sourceBlobs": {
+    "frontend/pages/sitemap.html": "c15936fcc5471da66eea0fa52361b8b8072baa3c",
+    "frontend/pages/walker/bird/index.html": "be87d3c76b5dce6f35454a22faabaa03eef617b7",
+    "frontend/pages/walker/birds.html": "1cc83268ae46da550296300eafbb9d45e5bfe349",
+    "frontend/pages/walker/cat/index.html": "43923339722209af6b67a6ccd86f612c264c381f",
+    "frontend/pages/walker/cats.html": "06c73a650ce49a6667ce1e83b35a325c5ae0cf0f",
+    "frontend/pages/walker/index.html": "0edadc3d24fb4a66581929c168fe4f120646301e",
+    "frontend/pages/walker/rabbit/index.html": "ae5fa6392b8176d97d0cb7c799b6faeb6627a1b6",
+    "frontend/pages/walker/rabbits.html": "a6311c4f2a31a27e528b03c30a1cb0c611596b47"
+  },
+  "screenshots": {
+    "bird-1280.png": "b2b74f487a74e5d6635462f75951b123bc521dcf6c0ead0c4061dc0e6812bce6",
+    "bird-390.png": "a351ad266f342e6d48740332c40eb4595d906b43cee362542ba8847c40f2b78c",
+    "cat-1280.png": "3a75d46a7ffc9886450f4606c3607162cb6c3198b2780b05eba752d07a3cd1e5",
+    "cat-390.png": "16ff9b38c49d06f5b5b5e7303c76a1c180c6cc5e6a3af9704f91ab228c988ee1",
+    "rabbit-1280.png": "6f5c51d4de404fc73e2d668417e8d2a1fbeb698dd2d7085af075d21612bccdb5",
+    "rabbit-390.png": "5cc86101befa765f5669dea63b232a19a23212d38770fc67c3f8d524899a169d"
+  }
+}
